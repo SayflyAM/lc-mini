@@ -1,0 +1,6 @@
+money = 2000
+if money >1000
+print("you are rich")
+else:
+print("Do you need money.?")
+
